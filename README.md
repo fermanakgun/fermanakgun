@@ -113,9 +113,9 @@ Atasözlerini harf taşlarıyla tamamlayın! Sakin bir kelime bulmacası: **sür
 
 **[Petek Kervanı: Arı Bulmacası](https://fermanakgun.github.io/proje-tanitim/petek-kervani/)** · *Comb Couriers: Hive Puzzle* — iPhone ve iPad
 
-Arıların renkli kareleri piksel resimden söküp kovana taşıdığı bal temalı bulmaca: **reklam yok, çevrimdışı, hesap yok.** Yakında App Store'da.
+Arıların renkli kareleri piksel resimden söküp kovana taşıdığı bal temalı bulmaca: **reklam yok, çevrimdışı, hesap yok.**
 
-[Tanıtım sayfası](https://fermanakgun.github.io/proje-tanitim/petek-kervani/) · [English](https://fermanakgun.github.io/proje-tanitim/petek-kervani/en.html)
+[App Store](https://apps.apple.com/tr/app/petek-kervan%C4%B1-ar%C4%B1-bulmacas%C4%B1/id6819395958) · [Tanıtım sayfası](https://fermanakgun.github.io/proje-tanitim/petek-kervani/) · [English](https://fermanakgun.github.io/proje-tanitim/petek-kervani/en.html)
 
 </td>
 </tr>
