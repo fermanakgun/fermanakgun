@@ -1,0 +1,25 @@
+# main dali PR denetimi. Bu daldaki her commit otomatik dagitilir.
+name: test PR denetimi
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  test-docker-derleme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Docker imajini derle
+        run: DOCKER_BUILDKIT=1 docker build -f Dockerfile -t test-denetim .
